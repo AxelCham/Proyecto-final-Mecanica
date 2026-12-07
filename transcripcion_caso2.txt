@@ -1,0 +1,73 @@
+
+=== SIMULADOR DE CARGAS PUNTUALES ===
+Dimensión del sistema (1 = 1D, 2 = 2D): 2
+Unidad de carga [C, mC, uC, nC, pC] (Enter = uC): uC
+Unidad de longitud [m, cm, mm] (Enter = m): m
+Número de cargas (mínimo 2; se recomiendan 3 o más en 2D): 3
+Carga q1 (valor con signo, en uC): 4
+  Posición x1 (en m): 0.0
+  Posición y1 (en m): 0.0
+Carga q2 (valor con signo, en uC): -3
+  Posición x2 (en m): 0.4
+  Posición y2 (en m): 0.0
+Carga q3 (valor con signo, en uC): 2
+  Posición x3 (en m): 0.0
+  Posición y3 (en m): 0.3
+Número de la carga sobre la que se calcula la fuerza (1-3): 2
+Número de puntos para calcular el campo (mínimo 3): 3
+Punto P1: x (en m): 0.2
+Punto P1: y (en m): 0.2
+Punto P2: x (en m): 0.6
+Punto P2: y (en m): 0.1
+Punto P3: x (en m): -0.2
+Punto P3: y (en m): -0.2
+
+==============================================================================
+FUERZA SOBRE q2 (-3 µC, (0.4, 0) m)
+k = 8.99e+09 N·m²/C²  |  distancias en m, fuerzas en N
+==============================================================================
+Contribuciones individuales (principio de superposición):
+  q1 (+4 µC) sobre q2:  d = 0.4000 m
+      F = (-6.7425e-01, +0.0000e+00) N   |F| = 6.7425e-01 N   [ATRACTIVA]
+      dirección: 180.00° respecto a +x
+  q3 (+2 µC) sobre q2:  d = 0.5000 m
+      F = (-1.7261e-01, +1.2946e-01) N   |F| = 2.1576e-01 N   [ATRACTIVA]
+      dirección: 143.13° respecto a +x
+------------------------------------------------------------------------------
+FUERZA NETA sobre q2:
+  F_neta = (-8.4686e-01, +1.2946e-01) N
+  |F_neta| = 8.5670e-01 N
+  dirección: 171.31° respecto a +x (antihorario)
+------------------------------------------------------------------------------
+Verificación F = qE:  E en la posición de q2 (sin su propio campo) = (+2.8229e+05, -4.3152e+04) N/C
+                      q·E = (-8.4686e-01, +1.2946e-01) N  (coincide con F_neta)
+
+==============================================================================
+CAMPO ELÉCTRICO TOTAL EN LOS PUNTOS DEFINIDOS  (unidades: N/C)
+==============================================================================
+P1 = (0.2, 0.2) m
+   aporte de q1 (+4 µC): d = 0.2828 m   E = (+3.1784e+05, +3.1784e+05) N/C   |E| = 4.4950e+05 N/C
+   aporte de q2 (-3 µC): d = 0.2828 m   E = (+2.3838e+05, -2.3838e+05) N/C   |E| = 3.3712e+05 N/C
+   aporte de q3 (+2 µC): d = 0.2236 m   E = (+3.2164e+05, -1.6082e+05) N/C   |E| = 3.5960e+05 N/C
+   E TOTAL = (+8.7786e+05, -8.1357e+04) N/C   |E| = 8.8163e+05 N/C
+   dirección: -5.29° respecto a +x
+------------------------------------------------------------------------------
+P2 = (0.6, 0.1) m
+   aporte de q1 (+4 µC): d = 0.6083 m   E = (+9.5867e+04, +1.5978e+04) N/C   |E| = 9.7189e+04 N/C
+   aporte de q2 (-3 µC): d = 0.2236 m   E = (-4.8245e+05, -2.4123e+05) N/C   |E| = 5.3940e+05 N/C
+   aporte de q3 (+2 µC): d = 0.6325 m   E = (+4.2643e+04, -1.4214e+04) N/C   |E| = 4.4950e+04 N/C
+   E TOTAL = (-3.4394e+05, -2.3946e+05) N/C   |E| = 4.1909e+05 N/C
+   dirección: -145.15° respecto a +x
+------------------------------------------------------------------------------
+P3 = (-0.2, -0.2) m
+   aporte de q1 (+4 µC): d = 0.2828 m   E = (-3.1784e+05, -3.1784e+05) N/C   |E| = 4.4950e+05 N/C
+   aporte de q2 (-3 µC): d = 0.6325 m   E = (+6.3965e+04, +2.1322e+04) N/C   |E| = 6.7425e+04 N/C
+   aporte de q3 (+2 µC): d = 0.5385 m   E = (-2.3026e+04, -5.7566e+04) N/C   |E| = 6.2000e+04 N/C
+   E TOTAL = (-2.7691e+05, -3.5409e+05) N/C   |E| = 4.4951e+05 N/C
+   dirección: -128.03° respecto a +x
+------------------------------------------------------------------------------
+
+[Gráficas guardadas en 'salida/' con el prefijo 'caso2']
+
+¿Analizar otro sistema? (s/n): n
+Fin del programa.
